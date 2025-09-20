@@ -1,0 +1,167 @@
+/* Slider section */
+.slider-section {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow: hidden; /* ✅ scrollbar hatane ke liye */
+}
+
+/* Slider images */
+.slider-img {
+  width: 100%;
+  height: 80vh;           /* ✅ Desktop height kam ki */
+  object-fit: cover;
+  display: block;
+}
+
+/* Left aligned captions */
+.left-caption {
+  left: 5%;           /* left side me chipkaya */
+  right: auto;
+  bottom: 15%;        /* thoda upar kiya */
+  text-align: left;   /* ✅ text left aligned */
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;   /* readability ke liye */
+}
+
+.left-caption h1 {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 10px;
+}
+
+.left-caption p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  color: #f1f1f1;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .slider-img {
+    height: 60vh;       /* ✅ Mobile me aur kam height */
+  }
+
+  .left-caption h1 {
+    font-size: 2rem;
+  }
+
+  .left-caption p {
+    font-size: 1rem;
+  }
+}
+
+
+
+
+
+/* ✅ Google Fonts ko CSS me import kiya */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ✅ Default font for body */
+
+/* ✅ Headings use Georgia */
+h1,
+h2 {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+  font-size: 3.5rem;
+  color: #fcfafa;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+
+.custom-paragraph {
+  font-family: 'Times New Roman', serif;
+  font-size: 30px;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.discount-row {
+  background: url("https://w0.peakpx.com/wallpaper/150/759/HD-wallpaper-ladies-treat-black-and-white-male-model-six-pack.jpg") no-repeat center center/cover;
+  width: 100%;
+  height: 600px;             /* height adjust kar sakte ho */
+  display: flex;
+  align-items: center;       /* vertical center */
+  justify-content: flex-start; /* left side push */
+  padding-left: 60px;
+  position: relative;
+}
+
+.discount-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* ✅ dark overlay for readability */
+}
+
+.discount-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;   /* ✅ left align */
+  text-align: left;
+  gap: 10px;
+  position: relative;        /* ✅ content overlay ke upar rahe */
+  z-index: 2;
+}
+
+.discount-content h1 {
+  font-size: 42px;
+  font-weight: bold;
+  color: #fff; /* white for visibility */
+  margin: 0;
+}
+
+.discount-content h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ff1493;
+  margin: 0;
+}
+
+.discount-content p {
+  font-size: 16px;
+  color: #eee;
+  margin: 5px 0 15px 0;
+}
+
+.discount-btn {
+  padding: 12px 24px;
+  background: #ff1493;
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.discount-btn:hover {
+  background: #e01382;
+}
+
+

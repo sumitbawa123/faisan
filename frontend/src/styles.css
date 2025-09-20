@@ -1,0 +1,8 @@
+body{ background:#f7f7f9; }
+.carousel-img{ max-height:360px; object-fit:cover; width:100%; }
+.product-thumb{ height:220px; object-fit:cover; width:100%; }
+.card h5{ font-size:1.05rem; }
+footer a:hover{ text-decoration:underline; }
+@media (max-width:576px){
+  .product-thumb{ height:160px; }
+}

@@ -1,0 +1,138 @@
+/* 🔹 Product Card Container */
+.product-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 🔹 Main Image */
+.product-img-wrapper {
+  width: 100%;
+  height: 260px;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.product-img-wrapper img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.product-img-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* 🔹 Thumbnails */
+.thumb-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 0;
+  flex-wrap: wrap;
+}
+
+.thumb {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  padding: 3px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.thumb:hover {
+  border-color: #f50057;
+}
+
+.thumb.active {
+  border-color: #f50057;
+  box-shadow: 0 0 5px rgba(245, 0, 87, 0.5);
+}
+
+/* 🔹 Card Body */
+.card-body {
+  padding: 20px;
+}
+
+.card-body .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.card-body .price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #f50057;
+  margin-bottom: 6px;
+}
+
+.card-body .desc {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+  min-height: 40px;
+}
+
+/* 🔹 View Details Button (Fix for <a> link) */
+/* 🔹 View Details Button (Fix for <a> link) */
+.btn-buy {
+  background: #f50057 !important;  /* ✅ force background */
+  color: #fff !important;          /* ✅ force text white */
+  border: none !important;
+  padding: 10px 0;                 /* ✅ थोड़ा height बढ़ाया */
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+  text-decoration: none !important;
+  display: inline-block;           /* ✅ inline-block better for buttons */
+  width: 100%;                     /* ✅ full width */
+  text-align: center;
+  margin-top: auto;                /* ✅ नीचे push in flex */
+}
+
+.btn-buy:hover {
+  background: #d10049 !important;
+  color: #fff !important;          /* ✅ keep white on hover */
+}
+
+/* 🔹 Responsive */
+@media (max-width: 768px) {
+  .product-img-wrapper {
+    height: 200px;
+  }
+
+  .card-body {
+    padding: 15px;
+  }
+
+  .card-body .card-title {
+    font-size: 1rem;
+  }
+
+  .card-body .desc {
+    font-size: 0.85rem;
+  }
+
+  .btn-buy {
+    font-size: 13px;
+    padding: 7px 0;
+  }
+}

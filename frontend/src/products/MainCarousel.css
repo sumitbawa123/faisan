@@ -1,0 +1,50 @@
+/* Carousel full width without causing scroll */
+#mainCarousel {
+  width: 100%;
+  overflow: hidden; /* 🔥 extra scroll हटाने के लिए */
+}
+
+/* Image full height */
+.carousel-img {
+  width: 100%;
+  height: 90vh;          /* स्क्रीन का 90% height */
+  object-fit: cover;     /* Image stretch नहीं होगी */
+  transition: transform 6s ease;
+}
+
+/* Zoom effect */
+.carousel-item.active .carousel-img.zoom-effect {
+  transform: scale(1.1);
+}
+
+/* Caption styling */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px 20px;
+  border-radius: 8px;
+}
+
+.carousel-caption h5 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.carousel-caption p {
+  font-size: 18px;
+  margin: 0;
+}
+
+/* Responsive fix */
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 60vh; /* Mobile पर छोटा height */
+  }
+
+  .carousel-caption h5 {
+    font-size: 20px;
+  }
+
+  .carousel-caption p {
+    font-size: 14px;
+  }
+}

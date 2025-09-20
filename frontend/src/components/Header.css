@@ -1,0 +1,258 @@
+/* src/styles/Header.css */
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+/* ✅ Centered Logo */
+.logo-top {
+  text-align: center;
+  padding: 15px 0 5px;
+}
+
+.logo-center {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+  letter-spacing: 5px;
+}
+
+.logo-center span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #777;
+  margin-top: -5px;
+}
+
+/* ✅ Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* desktop */
+  align-items: center;
+  padding: 10px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Links (Desktop) */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #f50057;
+}
+
+/* ✅ Actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Cart */
+.cart {
+  position: relative;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+
+.cart i {
+  margin-right: 5px;
+}
+
+.badge {
+  background: #f50057;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  position: absolute;
+  top: -8px;
+  left: 10px;
+}
+
+/* ✅ Hamburger button */
+.menu-btn {
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  display: none; /* desktop पर hidden */
+}
+
+/* ✅ Phone Button */
+.phone-btn {
+  background: #f50057;   /* pink theme */
+  color: white;
+  padding: 6px 12px;     /* thoda chhota padding */
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: 0.3s ease;
+}
+
+.phone-btn:hover {
+  background: #f50057;
+}
+
+/* 📱 Mobile screens par size adjust */
+@media (max-width: 576px) {
+  .phone-btn {
+    font-size: 12px;     /* chhota font */
+    padding: 5px 10px;   /* chhoti padding */
+    border-radius: 15px; /* chhoti rounded shape */
+  }
+
+
+  .nav-links {
+    display: none; /* hide by default */
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 100%;  /* navbar के नीचे open होगा */
+    left: 0;
+    right: 0;
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+    z-index: 1000;
+    text-align: center;
+  }
+
+  .nav-links.open {
+    display: flex; /* जब toggle हो तब दिखे */
+  }
+
+  .nav-actions {
+    gap: 10px;
+  }
+}
+
+
+
+
+
+/* Common box style */
+.box-red,
+.box-blue,
+.box-green {
+  padding: 40px 20px;
+ 
+  color: white;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+
+
+/* Specific background colors */
+.box-red {
+  background: #636262; /* Pink/Red */
+}
+
+.box-blue {
+  background: #f50057; /* Blue */
+}
+
+.box-green {
+  background: #3d3d3d; /* Green */
+}
+
+/* Headings */
+.heading-red,
+.heading-blue,
+.heading-green {
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Paragraph */
+.box-red p,
+.box-blue p,
+.box-green p {
+  font-size: clamp(13px, 1.5vw, 14px);
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+
+
+
+
+.auth-icon {
+  margin-left: 15px;
+  font-size: 20px;
+  color: #f50057;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  
+ 
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.auth-icon:hover {
+  background: #f50057;
+  color: #fff;
+}
+
+
+
+.user-name {
+  margin-left: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.logout-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-left: 15px;
+  font-size: 20px;
+  color: #f50057;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 2px solid #f50057;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #f50057;
+  color: #fff;
+}
+
